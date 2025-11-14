@@ -1,0 +1,20 @@
+body {
+  text-align: center;
+  background-color: #f0f0f0;
+  font-family: Arial;
+}
+video, canvas {
+  border: 2px solid #333;
+  margin-top: 20px;
+  max-width: 90%;
+}
+#sentenceBox {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #000;
+}
+button {
+  margin: 6px 4px;
+  padding: 5px 12px;
+}
+

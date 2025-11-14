@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nhận diện ký hiệu VSL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Nhận diện ký hiệu bằng webcam</h1>
+    <video id="userCam" autoplay muted playsinline></video>
+    <canvas id="resultCanvas"></canvas>
+    <div id="sentenceBox">
+        <div>Nhận diện: <span id="sentenceText"></span></div>
+        <div>Kết quả: <span id="resultText"></span></div>
+        <button id="spaceBtn">Space</button>
+        <button id="backspaceBtn">Backspace</button>
+        <button id="submitBtn">Enter</button>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
